@@ -8,10 +8,10 @@ mediante comandos enviados por un puerto **UART**.
 | Señal       | GPIO | Notas                                      |
 |-------------|------|--------------------------------------------|
 | LED Rojo    | 13   | Sale por PWM (LEDC canal 0).               |
-| LED Verde   | 4    | Sale por PWM (LEDC canal 1).               |
+| LED Verde   | 19   | Sale por PWM (LEDC canal 1).               |
 | LED Azul    | 5    | Sale por PWM (LEDC canal 2).               |
-| UART1 TX    | 22   | Conectar al RX del adaptador USB-TTL.      |
-| UART1 RX    | 23   | Conectar al TX del adaptador USB-TTL.      |
+| UART1 TX    | 16   | Conectar al RX del CH343 (COM10).          |
+| UART1 RX    | 17   | Conectar al TX del CH343 (COM10).          |
 | GND         | GND  | Común entre placa, LED y adaptador USB-TTL.|
 
 > **Nota:** En el ESP32-C6-DevKitC-1, el conector USB usa USB-Serial-JTAG.
@@ -75,3 +75,11 @@ control_UART_led/
     ├── library_led_c.h
     └── library_led_c.c
 ```
+
+---
+
+## Autor
+
+**Yeison Dénnir Termal Cuastumal**  
+Ingeniería Electrónica — Universidad Nacional de Colombia  2026
+[GitHub](https://github.com/Dennir)
