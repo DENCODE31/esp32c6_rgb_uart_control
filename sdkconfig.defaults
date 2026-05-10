@@ -1,0 +1,8 @@
+# Valores por defecto para el proyecto control_UART_led en ESP32-C6.
+# ESP-IDF cargara estos valores la primera vez que se compile el proyecto.
+
+# Stack mínimo para la tarea principal (suficiente para FreeRTOS + UART + LEDC).
+CONFIG_ESP_MAIN_TASK_STACK_SIZE=4096
+
+# Habilita la salida de printf por la consola por defecto del chip.
+CONFIG_ESP_CONSOLE_USB_SERIAL_JTAG=y
